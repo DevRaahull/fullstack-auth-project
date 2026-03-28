@@ -1,0 +1,72 @@
+HOW TO RUN THE PROJECT
+
+Step 1: Start Backend Server
+1. Open terminal
+2. Go to backend folder:
+   cd ci-project
+3. Run server:
+   php spark serve
+Backend will run on:
+http://localhost:8080
+
+
+Step 2: Start Frontend (React)
+1. Open new terminal
+2. Go to frontend folder:
+   cd frontend
+3. Start React app:
+   npm start
+Frontend will run on:
+http://localhost:3000
+
+
+HOW TO REGISTER
+1. Open:
+   http://localhost:3000
+2. Fill the registration form:
+   - Email
+   - First Name
+   - Last Name
+   - Password
+   - University
+   - Gender
+   - Year Joined
+3. Click Register
+
+Expected Result:
+User + Teacher Created
+Data will be saved in database
+
+
+HOW TO LOGIN
+1. Go to Login page
+2. Enter:
+   - Email
+   - Password
+3. Click Login
+
+Expected Result:
+Login successful
+
+
+PROJECT FLOW
+Frontend (React) → API → Backend (CodeIgniter) → Database (MySQL)
+
+
+TECHNOLOGIES USED
+- React.js
+- CodeIgniter 4
+- MySQL
+- Axios
+
+
+FEATURES
+- User Registration
+- Secure Password Hashing
+- Login Authentication
+- API Integration
+- Database Storage
+
+
+FINAL NOTE
+This project demonstrates a full-stack authentication system using React and CodeIgniter.
